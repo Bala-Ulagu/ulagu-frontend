@@ -1,0 +1,83 @@
+.ulagu-brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  max-height: 2.85rem;
+  background: transparent;
+  text-decoration: none;
+}
+
+.ulagu-logo-img {
+  height: 2.6rem;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.ulagu-text-area {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", "Noto Sans Tamil", sans-serif;
+}
+
+.ulagu-title-en {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+}
+
+.ulagu-tamil-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+}
+
+.ulagu-title-ta {
+  font-family: "Noto Sans Tamil", "Plus Jakarta Sans", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
+.ulagu-accent-bar {
+  flex: 1;
+  min-width: 1.75rem;
+  max-width: 3.25rem;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--orange) 0%, #ffb000 100%);
+}
+
+.ulagu-tagline {
+  margin: 0.18rem 0 0;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.48rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ulagu-dot {
+  color: var(--orange);
+  font-size: 1.1em;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .ulagu-tagline {
+    display: none;
+  }
+}

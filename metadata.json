@@ -1,0 +1,6 @@
+{
+  "name": "Ulagu | உலகு",
+  "description": "Free knowledge for every Indian. Ulagu turns government schemes, the Constitution and everyday problems into simple lessons, games and step-by-step guides, in Tamil and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
